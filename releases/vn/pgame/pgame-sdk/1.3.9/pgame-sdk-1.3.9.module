@@ -1,0 +1,111 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "vn.pgame",
+    "module": "pgame-sdk",
+    "version": "1.3.9",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.9.24"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pgame-sdk-1.3.9.aar",
+          "url": "pgame-sdk-1.3.9.aar",
+          "size": 64483,
+          "sha512": "79d4a93c3a00edf3c64563b8a26ba9c00de635422c8a131ab39a36ef7b4ff94b76fcbaf9b7f6afd00891b25eda4d01fec14229c28f92efaf75c8e526afeeca60",
+          "sha256": "70732296016cf894eb91773226de8defe9cd4040fd701d90b2fd578ffc3cf6ab",
+          "sha1": "361e4496829823d0df0ce9eb29b359e4742c2828",
+          "md5": "cb204055dcecd39c3a0e70b24052473b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.13.1"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.0"
+          }
+        },
+        {
+          "group": "androidx.browser",
+          "module": "browser",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.json",
+          "module": "json",
+          "version": {
+            "requires": "20240303"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "1.9.24"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pgame-sdk-1.3.9.aar",
+          "url": "pgame-sdk-1.3.9.aar",
+          "size": 64483,
+          "sha512": "79d4a93c3a00edf3c64563b8a26ba9c00de635422c8a131ab39a36ef7b4ff94b76fcbaf9b7f6afd00891b25eda4d01fec14229c28f92efaf75c8e526afeeca60",
+          "sha256": "70732296016cf894eb91773226de8defe9cd4040fd701d90b2fd578ffc3cf6ab",
+          "sha1": "361e4496829823d0df0ce9eb29b359e4742c2828",
+          "md5": "cb204055dcecd39c3a0e70b24052473b"
+        }
+      ]
+    }
+  ]
+}
